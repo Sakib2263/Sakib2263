@@ -1,11 +1,11 @@
-<a href="[https://sakib-hasan.netlify.app](http://thesakibhasan.com/)"><img src="assets/banner.svg" alt="Sakib Hasan: I build growth for apps and games" width="100%"></a>
+<a href="https://thesakibhasan.com"><img src="assets/banner.svg" alt="Sakib Hasan: I build growth for apps and games" width="100%"></a>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=FF6B3D&center=true&vCenter=true&width=640&lines=User+acquisition+%26+ad+monetization+for+mobile+games;Publisher+partnerships+%E2%80%A2+%243M%2B+partner+revenue;Building+games+with+three.js+%26+Unity;Hivemind%3A+multi-model+AI+coding+team" alt="Typing intro"></a>
 </p>
 
 <p align="center">
-  <a href="[https://sakib-hasan.netlify.app](http://thesakibhasan.com/)"><img src="https://img.shields.io/badge/Portfolio-sakib--hasan.netlify.app-FF6B3D?style=for-the-badge&labelColor=14110F" alt="Portfolio"></a>
+  <a href="https://sakib-hasan.netlify.app"><img src="https://img.shields.io/badge/Portfolio-sakib--hasan.netlify.app-FF6B3D?style=for-the-badge&labelColor=14110F" alt="Portfolio"></a>
   <a href="https://sakib-hasan.netlify.app/play/"><img src="https://img.shields.io/badge/Game_Zone-Play_my_games-7FD6C2?style=for-the-badge&labelColor=14110F" alt="Game Zone"></a>
   <a href="https://www.linkedin.com/in/sakibhasancsedu/"><img src="https://img.shields.io/badge/LinkedIn-sakibhasancsedu-FFA24A?style=for-the-badge&labelColor=14110F&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sakibhasan2263@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-F3ECE4?style=for-the-badge&labelColor=14110F&logo=gmail&logoColor=white" alt="Email"></a>
