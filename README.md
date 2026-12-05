@@ -32,12 +32,13 @@ education: BSc CSE, University of Dhaka
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🧠 **[Hivemind](https://github.com/Sakib2263/hivemind-public)** | Claude leads, free models (GLM, DeepSeek, Gemini) build through a local relay, with cross-vendor review and quality gates | Python · Bash · AI agents |
-| 🏰 **[Cottage Guard / Holdfast 3D](https://sakib-hasan.netlify.app/play/)** | Pastel 3D tower defense, built solo | three.js · Android |
-| ⚙️ **[Windup: Gear Connect](https://sakib-hasan.netlify.app/play/)** | Calm gear-connect logic puzzle, built solo | three.js · Android |
-| 🌐 **[sakib-portfolio](https://github.com/Sakib2263/sakib-portfolio)** | This portfolio: 4 themes, 3D hero, offline assistant "Kibo", Game Zone | Vite · three.js · GSAP |
+| 🧠 **[Hivemind Control](https://github.com/Sakib2263/hivemind-app)** | A whole AI team on your PC in one window: one lead AI plans, free and low-cost models build, scripts check every result | Windows app · AI agents |
+| 🧊 **[PolyWeaver](https://github.com/Sakib2263/polyweaver)** | Local Blender + Unity 6 studio that makes stylized low-poly, rigged, animated 3D game characters and props with AI agents | Blender · Unity 6 · Python |
+| 🏰 **[Cottage Guard / Holdfast 3D](https://sakib-hasan.netlify.app/play/)** | Pastel 3D tower defense, built solo (play it in the browser) | three.js · Android |
+| ⚙️ **[Windup: Gear Connect](https://sakib-hasan.netlify.app/play/)** | Calm gear-connect logic puzzle, built solo (play it in the browser) | three.js · Android |
+| 🧩 **[64-Bit NASM Assembly Examples](https://github.com/Sakib2263/64-Bit-NASM-Assembly-Code-Examples)** | 64-bit NASM code examples, my most-starred repo | Assembly |
 | 🌿 **[Plant Disease Classification](https://github.com/Sakib2263/Plant-disease-classification-Using-leaf-image)** | Leaf-image disease classifier | TensorFlow · Keras |
-| ✈️ **[AirStrike Defense](https://github.com/Sakib2263/AirStrike-Defense)** | Classic defense game from scratch | C++ · iGraphics |
+| ✈️ **[AirStrike Defense](https://github.com/Sakib2263/AirStrike-Defense)** | Classic defense game from scratch | C++ · BGI |
 
 ### 🛠️ Toolbox
 
