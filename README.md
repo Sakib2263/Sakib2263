@@ -9,39 +9,55 @@
 
 <sub>The hill is my last 60 days on GitHub. It redraws itself every day.</sub>
 
-I run growth and partnerships at Borofpani, the games unit of Softograph in Dhaka. After work I build my own games and the AI tools I make them with.
+I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I run user acquisition, ad monetization and publisher deals at Borofpani, the games unit of Softograph. After work I build my own games and the AI tools I make them with.
 
-**[thesakibhasan.com](https://thesakibhasan.com/)** &nbsp;&nbsp; [Play my games](https://thesakibhasan.com/play/) &nbsp;&nbsp; [CV](https://thesakibhasan.com/Sakib_Hasan_CV.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sakibhasancsedu/) &nbsp;&nbsp; [YouTube](https://www.youtube.com/@Classified006) &nbsp;&nbsp; [Email](mailto:sakibhasan2263@gmail.com)
+<a href="https://thesakibhasan.com/"><img src="assets/button-portfolio.svg" width="32%" alt="Portfolio of Sakib Hasan"></a>
+<a href="https://thesakibhasan.com/play/"><img src="assets/button-play.svg" width="32%" alt="Play my mobile and web games"></a>
+<a href="https://thesakibhasan.com/Sakib_Hasan_CV.pdf"><img src="assets/button-cv.svg" width="32%" alt="Sakib Hasan CV (PDF)"></a>
+<a href="https://www.linkedin.com/in/sakibhasancsedu/"><img src="assets/button-linkedin.svg" width="32%" alt="Sakib Hasan on LinkedIn"></a>
+<a href="https://www.youtube.com/@Classified006"><img src="assets/button-youtube.svg" width="32%" alt="Classified006 on YouTube"></a>
+<a href="mailto:sakibhasan2263@gmail.com"><img src="assets/button-email.svg" width="32%" alt="Email Sakib Hasan"></a>
 
-## Tools you can use
+## Free tools for AI, game art and Windows
 
-<a href="https://github.com/Sakib2263/relvark-app"><img src="assets/relvark.svg" width="24%" alt="Relvark"></a>
-<a href="https://github.com/Sakib2263/polyweaver"><img src="assets/polyweaver.svg" width="24%" alt="PolyWeaver"></a>
-<a href="https://github.com/Sakib2263/CleanC"><img src="assets/cleanc.svg" width="24%" alt="CleanC"></a>
-<a href="https://github.com/Sakib2263/PC-Health"><img src="assets/pc-health.svg" width="24%" alt="PC-Health"></a>
+<a href="https://github.com/Sakib2263/relvark-app"><img src="assets/relvark.svg" width="24%" alt="Relvark, a desktop app that runs a team of AI coding agents"></a>
+<a href="https://github.com/Sakib2263/polyweaver"><img src="assets/polyweaver.svg" width="24%" alt="PolyWeaver, a Blender and Unity low-poly 3D character generator"></a>
+<a href="https://github.com/Sakib2263/CleanC"><img src="assets/cleanc.svg" width="24%" alt="CleanC, a free C: drive cleaner for Windows"></a>
+<a href="https://github.com/Sakib2263/PC-Health"><img src="assets/pc-health.svg" width="24%" alt="PC-Health, a Windows temperature and hardware monitor"></a>
 
-- **[Relvark](https://github.com/Sakib2263/relvark-app)** puts a whole AI team in one window. A strong model plans, free and low-cost models build, and tests check every result. For Windows and Mac.
-- **[PolyWeaver](https://github.com/Sakib2263/polyweaver)** makes low-poly game characters and props, rigged and animated, with Blender and Unity 6 on your own PC. No paid 3D services.
-- **[CleanC](https://github.com/Sakib2263/CleanC)** finds what is filling your C: drive and clears it safely. It took one PC from 9 GB free to 85 GB.
-- **[PC-Health](https://github.com/Sakib2263/PC-Health)** shows live temperatures, fan speeds, memory and drive health in your browser, from a 47 KB program.
+- **[Relvark](https://github.com/Sakib2263/relvark-app)** puts a whole team of AI coding agents in one window. A strong model plans, free and low-cost models build, and tests check every result. For Windows and Mac.
+- **[PolyWeaver](https://github.com/Sakib2263/polyweaver)** makes low-poly 3D game characters and props, rigged and animated, with Blender and Unity 6 on your own PC. No paid 3D services.
+- **[CleanC](https://github.com/Sakib2263/CleanC)** is a Windows disk cleaner. It finds what is filling your C: drive and clears it safely. It took one PC from 9 GB free to 85 GB.
+- **[PC-Health](https://github.com/Sakib2263/PC-Health)** is a Windows hardware monitor. It shows live CPU and GPU temperatures, fan speeds, memory and SSD health in your browser, from a 47 KB program.
 
 ## Games you can play
 
-<a href="https://playgama.com/game/windup-gear-connect-puzzle"><img src="assets/windup.svg" width="49%" alt="Windup"></a>
-<a href="https://playgama.com/game/holdfast-3d"><img src="assets/cottage-guard.svg" width="49%" alt="Cottage Guard"></a>
+<a href="https://playgama.com/game/windup-gear-connect-puzzle"><img src="assets/windup.svg" width="49%" alt="Windup, a gear puzzle game"></a>
+<a href="https://playgama.com/game/holdfast-3d"><img src="assets/cottage-guard.svg" width="49%" alt="Cottage Guard, a 3D tower defense game"></a>
 
 - **Windup** is a calm puzzle: connect every gear, then watch the machine run. [Play in the browser](https://playgama.com/game/windup-gear-connect-puzzle) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.borofpani.windup).
 - **Cottage Guard** is a pastel 3D tower defense, called Holdfast 3D on the web. [Play in the browser](https://playgama.com/game/holdfast-3d) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.borofpani.cottageguard).
 
 I built both solo with three.js.
 
-## The day job
+## Building in public
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/activity-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/activity-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/activity-wide-dark.svg">
+  <img src="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/activity-wide-light.svg" width="100%" alt="Contributions in the last year, current streak, best streak and stars, beside a calendar of recent weeks with a gear rolling over it">
+</picture>
+
+<sub>Contributions and streaks cover the last 12 months. Each bubble is a day, and bigger means busier.</sub>
+
+## Growth and monetization work
 
 - Grew Borofpani's revenue **500%** in two years, with **$3M+** of it from partnerships
 - Onboarded and managed **20+** publisher partners
 - Ran **$500K+** a month in ad spend, and scaled **50+** titles over six years
 
-Most of that work happens in Google Ads, Meta, TikTok, AppLovin MAX, AdMob, LevelPlay and Firebase.
+I specialise in hybrid-casual and puzzle games. The tools are Google Ads, Meta, TikTok and Unity Ads for user acquisition, AppLovin MAX, AdMob and LevelPlay for ad mediation, and Firebase for analytics.
 
 ## Writing
 

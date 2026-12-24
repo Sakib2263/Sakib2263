@@ -35,15 +35,19 @@ def text(s, size, x, y, weight="700", anchor="start", track=0.0, letters=False):
     return "".join(parts), width
 
 
-def fetch():
-    q = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"
+def ask(query):
     req = urllib.request.Request(
         "https://api.github.com/graphql",
-        json.dumps({"query": q, "variables": {"u": USER}}).encode(),
+        json.dumps({"query": query, "variables": {"u": USER}}).encode(),
         {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "Content-Type": "application/json"},
     )
     with urllib.request.urlopen(req, timeout=30) as r:
-        weeks = json.load(r)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+        return json.load(r)["data"]["user"]
+
+
+def fetch():
+    user = ask("query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}")
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
     return [[d["date"], d["contributionCount"]] for w in weeks for d in w["contributionDays"]]
 
 
@@ -65,6 +69,12 @@ def hill(counts, width, ledge, tallest, blur):
         pts = [sum(pts[max(i - 4, 0):i + 5]) / len(pts[max(i - 4, 0):i + 5]) for i in range(len(pts))]
     top = max(pts) or 1
     return [(i * 6, 44 + (tallest - 44) * p / top) for i, p in enumerate(pts)]
+
+
+def wheel(r, c):
+    teeth = "".join(f'<rect x="-4.6" y="{-r}" width="9.2" height="{2 * r}" rx="2.4" transform="rotate({k * 36})"/>' for k in range(5))
+    return (f'<g fill="{c["ball"]}">{teeth}<circle r="{r - 5}"/></g><circle r="{r * 0.42:.1f}" fill="{c["mark"]}"/>'
+            f'<circle cy="{-r * 0.58:.1f}" r="2.6" fill="{c["mark"]}"/>')
 
 
 def ride(pts, H, r, stop):
@@ -161,9 +171,7 @@ def draw(days, shape, theme):
         toys = "".join(f'<g transform="translate({x} {y})"><g class="t" style="animation-duration:{d}s;animation-delay:-{i * 1.7:.1f}s">{a}</g></g>'
                        for i, (x, y, d, a) in enumerate(art))
 
-    teeth = "".join(f'<rect x="-4.6" y="{-r}" width="9.2" height="{2 * r}" rx="2.4" transform="rotate({k * 36})"/>' for k in range(5))
-    gear = (f'<g fill="{c["ball"]}">{teeth}<circle r="{r - 5}"/></g><circle r="{r * 0.42:.1f}" fill="{c["mark"]}"/>'
-            f'<circle cy="{-r * 0.58:.1f}" r="2.6" fill="{c["mark"]}"/>')
+    gear = wheel(r, c)
     alt = f"Sakib Hasan. I build growth for apps and games. Hill drawn from {sum(counts)} GitHub contributions in the last {len(counts)} days."
     css = f""".w{{transform-origin:0 {H}px}}.s{{transform-origin:0 {r}px}}
 .m{{transform:translate({ex:.1f}px,{ey:.1f}px)}}.r{{transform:rotate({ea:.0f}deg)}}
