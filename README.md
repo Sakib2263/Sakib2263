@@ -11,7 +11,7 @@
 
 I run growth and partnerships at Borofpani, the games unit of Softograph in Dhaka. After work I build my own games and the AI tools I make them with.
 
-**[thesakibhasan.com](https://thesakibhasan.com/)** &nbsp;&nbsp; [Play my games](https://thesakibhasan.com/play/) &nbsp;&nbsp; [CV](https://thesakibhasan.com/Sakib_Hasan_CV.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sakibhasancsedu/) &nbsp;&nbsp; [Email](mailto:sakibhasan2263@gmail.com)
+**[thesakibhasan.com](https://thesakibhasan.com/)** &nbsp;&nbsp; [Play my games](https://thesakibhasan.com/play/) &nbsp;&nbsp; [CV](https://thesakibhasan.com/Sakib_Hasan_CV.pdf) &nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/sakibhasancsedu/) &nbsp;&nbsp; [YouTube](https://www.youtube.com/@Classified006) &nbsp;&nbsp; [Email](mailto:sakibhasan2263@gmail.com)
 
 ## Tools you can use
 
