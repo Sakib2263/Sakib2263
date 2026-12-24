@@ -1,4 +1,4 @@
-# Redraws the README header from the last 60 days of commits, once a day, into the `output` branch.
+# Redraws the README header from the last 60 days of GitHub activity, once a day, into the `output` branch.
 name: Header
 on:
   schedule:

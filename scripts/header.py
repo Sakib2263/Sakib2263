@@ -1,4 +1,4 @@
-"""Draws the README header: the last 60 days of commits as a hill, with a gear hopping its way to today.
+"""Draws the README header: the last 60 days of GitHub activity as a hill, with a gear hopping its way to today.
 
 Usage: python3 scripts/header.py OUT_DIR [data.json]
 Without data.json it asks the GitHub API (needs GITHUB_TOKEN). Standard library only.
@@ -139,7 +139,7 @@ def draw(days, shape, theme):
             f'<path class="f" style="transform-origin:{fx}px {fy - 67:.0f}px" d="M{fx - 2} {fy - 84:.1f}q-12 9-24 8t-24 9q12 9 24 8t24 9z" fill="{c["low"]}"/>')
 
     best = max(range(len(counts)), key=lambda i: counts[i])
-    label = f"{counts[best]} commits on {nice(days[best][0])}"
+    label = f"{counts[best]} contributions on {nice(days[best][0])}"
     _, lw = text(label, cs, 0, 0, "500")
     px, ph = max(pts, key=lambda p: p[1])
     lx = min(max(px, lw / 2 + 2), W - lw / 2 - 2)
@@ -164,7 +164,7 @@ def draw(days, shape, theme):
     teeth = "".join(f'<rect x="-4.6" y="{-r}" width="9.2" height="{2 * r}" rx="2.4" transform="rotate({k * 36})"/>' for k in range(5))
     gear = (f'<g fill="{c["ball"]}">{teeth}<circle r="{r - 5}"/></g><circle r="{r * 0.42:.1f}" fill="{c["mark"]}"/>'
             f'<circle cy="{-r * 0.58:.1f}" r="2.6" fill="{c["mark"]}"/>')
-    alt = f"Sakib Hasan. I build growth for apps and games. Hill drawn from {sum(counts)} commits in the last {len(counts)} days."
+    alt = f"Sakib Hasan. I build growth for apps and games. Hill drawn from {sum(counts)} GitHub contributions in the last {len(counts)} days."
     css = f""".w{{transform-origin:0 {H}px}}.s{{transform-origin:0 {r}px}}
 .m{{transform:translate({ex:.1f}px,{ey:.1f}px)}}.r{{transform:rotate({ea:.0f}deg)}}
 @media(prefers-reduced-motion:no-preference){{
@@ -197,4 +197,4 @@ if __name__ == "__main__":
     for shape in SHAPES:
         for theme in THEMES:
             (out / f"header-{shape}-{theme}.svg").write_text(draw(days, shape, theme))
-    print(f"{sum(n for _, n in days)} commits in {len(days)} days")
+    print(f"{sum(n for _, n in days)} contributions in {len(days)} days")

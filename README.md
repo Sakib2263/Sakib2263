@@ -3,11 +3,11 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/header-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/header-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/header-wide-dark.svg">
-    <img src="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/header-wide-light.svg" width="100%" alt="Sakib Hasan. I build growth for apps and games. Below the name, a small gear hops over a hill drawn from the last 60 days of commits.">
+    <img src="https://raw.githubusercontent.com/Sakib2263/Sakib2263/output/header-wide-light.svg" width="100%" alt="Sakib Hasan. I build growth for apps and games. Below the name, a small gear hops over a hill drawn from the last 60 days of GitHub activity.">
   </picture>
 </a>
 
-<sub>The hill is my last 60 days of commits. It redraws itself every day.</sub>
+<sub>The hill is my last 60 days on GitHub. It redraws itself every day.</sub>
 
 I run growth and partnerships at Borofpani, the games unit of Softograph in Dhaka. After work I build my own games and the AI tools I make them with.
 
