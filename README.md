@@ -9,7 +9,7 @@
 
 <sub>The hill is my last 60 days on GitHub. It redraws itself every day.</sub>
 
-I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I run user acquisition, ad monetization and publisher deals at Borofpani, the games unit of Softograph. After work I build my own games and the AI tools I make them with.
+I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I lead [Borofpani](https://borofpani.com), the games unit of [Softograph](https://softograph.com), and run its user acquisition, ad monetization and publisher deals. After work I build my own games and the AI tools I make them with.
 
 <a href="https://thesakibhasan.com/"><img src="assets/button-portfolio.svg" width="32%" alt="Portfolio of Sakib Hasan"></a>
 <a href="https://thesakibhasan.com/play/"><img src="assets/button-play.svg" width="32%" alt="Play my mobile and web games"></a>
@@ -17,6 +17,14 @@ I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I run us
 <a href="https://www.linkedin.com/in/sakibhasancsedu/"><img src="assets/button-linkedin.svg" width="32%" alt="Sakib Hasan on LinkedIn"></a>
 <a href="https://www.youtube.com/@Classified006"><img src="assets/button-youtube.svg" width="32%" alt="Classified006 on YouTube"></a>
 <a href="mailto:sakibhasan2263@gmail.com"><img src="assets/button-email.svg" width="32%" alt="Email Sakib Hasan"></a>
+
+## What I'm building at Borofpani
+
+I joined Softograph as a Digital Marketing Manager, became Growth Manager, then took over Borofpani. We're turning it into what we believe is Bangladesh's first game studio with a complete ecosystem: design, development, publishing, growth and monetization in one place, with local and global brands as partners.
+
+<a href="https://arcwing.borofpani.com/"><img src="assets/arcwing.jpg" width="100%" alt="Arcwing, a drone flight simulator by Borofpani: FPV, racing, tactical and cinematic"></a>
+
+**[Arcwing](https://arcwing.borofpani.com/)** is our newest launch, a drone simulator built fully in-house in Bangladesh. Racers and hobby pilots practise on it in the browser, and drone makers can test a model in the sim before they build it.
 
 ## Free tools for AI, game art and Windows
 
@@ -65,7 +73,7 @@ I built both solo with three.js.
 
 ## Growth and monetization work
 
-- Grew Borofpani's revenue **500%** in two years, with **$3M+** of it from partnerships
+- Grew [Borofpani](https://borofpani.com)'s revenue **500%** in two years, with **$3M+** of it from partnerships
 - Onboarded and managed **20+** publisher partners
 - Ran **$500K+** a month in ad spend, and scaled **50+** titles over six years
 
