@@ -218,6 +218,54 @@ def cottage():
               "@keyframes s{0%{transform:scale(.3);opacity:0}20%{opacity:.95}to{transform:translate(26px,-74px) scale(1.7);opacity:0}}")
 
 
+def smash():
+    # A pyramid of cans on a table; the ball comes in, the top can hops.
+    def can(x, y, col, dark, cls=""):
+        return (f'<g class="{cls}" style="transform-origin:{x + 39}px {y + 92}px"><rect x="{x}" y="{y}" width="78" height="92" rx="12" fill="{col}"/><path d="M{x + 56} {y}h10a12 12 0 0 1 12 12v68a12 12 0 0 1-12 12h-10z" fill="{dark}"/>'
+                f'<rect x="{x}" y="{y + 30}" width="78" height="32" fill="#FFF3E6"/><path d="M{x + 39} {y + 34}l3.6 7.6 8.4 1-6.200 5.700 1.700 8.300-7.500-4.200-7.500 4.200 1.700-8.300-6.200-5.700 8.400-1z" fill="{dark}"/></g>')
+    c = (("#FF6B3D", "#C9431A"), ("#17B8A6", "#0E7C70"), ("#FFC45E", "#D9942A"))
+    art = '<rect x="0" y="470" width="640" height="70" fill="#F4A24A"/><rect x="0" y="470" width="640" height="14" fill="#FFC079"/>'
+    for i in range(3):
+        art += can(318 + i * 88, 378, *c[i % 3])
+    for i in range(2):
+        art += can(362 + i * 88, 282, *c[(i + 1) % 3], "w")
+    art += can(406, 186, *c[0], "h")
+    art += '<g class="b"><path d="M40 420L190 330" stroke="#fff" stroke-opacity=".35" stroke-width="30" stroke-linecap="round"/><circle cx="214" cy="316" r="38" fill="#1C1A26"/><circle cx="201" cy="302" r="10" fill="#5a5570"/></g>'
+    save("smash-party", "Smash Party", 640, 540, "#5B2C6B", "#FFF3E6", art, 80, 106,
+         move=".b{animation:b 3.4s cubic-bezier(.5,0,.4,1) infinite}.h{animation:h 3.4s ease-in-out infinite}.w{animation:w 3.4s ease-in-out infinite}",
+         keys="@keyframes b{0%{transform:translate(-260px,150px)}30%,46%{transform:translate(58px,-26px)}70%,to{transform:translate(-260px,150px)}}"
+              "@keyframes h{0%,29%{transform:none}40%{transform:translate(26px,-58px) rotate(24deg)}58%{transform:none}64%{transform:scale(1.06,.93)}70%,to{transform:none}}"
+              "@keyframes w{0%,29%{transform:none}36%{transform:rotate(4deg)}46%{transform:rotate(-2deg)}56%,to{transform:none}}")
+
+
+def toycar():
+    # Tangled toy roads; the taxi has the only clear way out.
+    road = lambda d: f'<path d="{d}" fill="none" stroke="#2B3FA8" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#FFF3E6" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#5B78FF" stroke-width="4" stroke-dasharray="14 14" stroke-linecap="round"/>'
+    def car(x, y, col, dark, cls="", turn=0):
+        return (f'<g class="{cls}"><g transform="translate({x} {y}) rotate({turn})"><rect x="-44" y="-22" width="88" height="44" rx="14" fill="{col}"/><rect x="-20" y="-17" width="38" height="34" rx="9" fill="{dark}"/>'
+                f'<rect x="-13" y="-13" width="24" height="26" rx="6" fill="{col}"/><circle cx="40" cy="-12" r="4.500" fill="#FFF7D6"/><circle cx="40" cy="12" r="4.500" fill="#FFF7D6"/></g></g>')
+    art = (road("M470 560V330A50 50 0 0 0 420 280H210A50 50 0 0 0 160 330V470") + road("M590 200H300A40 40 0 0 0 260 240V330A60 60 0 0 0 320 390H700")
+           + car(160, 420, "#17B8A6", "#0E7C70", "q", -90) + car(470, 470, "#FF6B3D", "#C9431A", "q", -90) + car(380, 390, "#FFC45E", "#B97716", "g"))
+    save("toy-car-tangle", "Toy Car Tangle", 640, 540, "#5B78FF", "#FFF3E6", art, 76, 106,
+         move=".g{animation:g 4.6s cubic-bezier(.6,0,.7,.6) infinite}.q{animation:q 1.1s ease-in-out infinite alternate}",
+         keys="@keyframes g{0%,22%{transform:none}30%{transform:translateX(-10px)}58%{transform:translateX(330px)}58.100%{transform:translateX(330px);opacity:0}70%{transform:translateX(-40px);opacity:0}80%,to{transform:none;opacity:1}}@keyframes q{to{transform:translateY(-3px)}}")
+
+
+def zoo():
+    # A giraffe looks over the savanna.
+    art = ('<circle cx="140" cy="300" r="92" fill="#FFD98A"/><path d="M0 430C160 380 300 440 640 392V540H0z" fill="#C96A2B"/><path d="M0 482C200 440 420 500 640 452V540H0z" fill="#8F4318"/>'
+           '<g class="t"><path d="M176 452L186 330" stroke="#5A2A12" stroke-width="14" stroke-linecap="round"/><path d="M184 372L150 326M187 352L226 316" stroke="#5A2A12" stroke-width="9" stroke-linecap="round"/><ellipse cx="146" cy="312" rx="66" ry="22" fill="#2E6B4F"/><ellipse cx="226" cy="298" rx="72" ry="24" fill="#3D8F6E"/></g>'
+           '<g transform="translate(0 24)"><g stroke="#E39B3C" stroke-width="22" stroke-linecap="round"><path d="M414 396V488M446 400V494M528 396V488M556 392V482"/></g><path d="M574 330q26 30 14 70" stroke="#E39B3C" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="588" cy="404" r="9" fill="#5A2A12"/>'
+           '<rect x="394" y="306" width="188" height="106" rx="50" fill="#FFC45E"/>'
+           '<g class="n"><path d="M424 350L382 176" stroke="#FFC45E" stroke-width="46" stroke-linecap="round"/><path d="M372 168V136M396 164V132" stroke="#E39B3C" stroke-width="9" stroke-linecap="round"/><circle cx="372" cy="132" r="8" fill="#5A2A12"/><circle cx="396" cy="128" r="8" fill="#5A2A12"/>'
+           '<path d="M408 176L436 158" stroke="#E39B3C" stroke-width="14" stroke-linecap="round"/><rect x="308" y="156" width="106" height="54" rx="27" fill="#FFC45E"/><rect x="300" y="172" width="44" height="40" rx="20" fill="#FFE1A6"/><circle cx="372" cy="178" r="7" fill="#3B1D0A"/>'
+           '<g fill="#C9731F"><circle cx="396" cy="226" r="11"/><circle cx="410" cy="262" r="13"/><circle cx="398" cy="290" r="9"/><circle cx="424" cy="306" r="11"/></g></g>'
+           '<g fill="#C9731F"><circle cx="452" cy="344" r="15"/><circle cx="494" cy="334" r="12"/><circle cx="484" cy="376" r="16"/><circle cx="532" cy="356" r="17"/><circle cx="440" cy="384" r="10"/><circle cx="560" cy="384" r="9"/></g></g>')
+    save("zoo-ranger", "Zoo Ranger", 640, 540, "#F58A4B", "#3B1D0A", art, 80, 106,
+         move=".n{transform-origin:424px 356px;animation:n 5s ease-in-out infinite}.t{transform-origin:176px 452px;animation:t 4s ease-in-out infinite alternate}",
+         keys="@keyframes n{0%,to{transform:rotate(-2deg)}40%{transform:rotate(7deg)}55%{transform:rotate(7deg)}}@keyframes t{from{transform:rotate(-1.500deg)}to{transform:rotate(1.500deg)}}")
+
+
 if __name__ == "__main__":
-    for f in (relvark, polyweaver, cleanc, pchealth, windup, cottage):
+    for f in (relvark, polyweaver, cleanc, pchealth, windup, cottage, smash, toycar, zoo):
         f()

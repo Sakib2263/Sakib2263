@@ -30,13 +30,25 @@ I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I run us
 - **[CleanC](https://github.com/Sakib2263/CleanC)** is a Windows disk cleaner. It finds what is filling your C: drive and clears it safely. It took one PC from 9 GB free to 85 GB.
 - **[PC-Health](https://github.com/Sakib2263/PC-Health)** is a Windows hardware monitor. It shows live CPU and GPU temperatures, fan speeds, memory and SSD health in your browser, from a 47 KB program.
 
-## Games you can play
+## Games I made
+
+New on Google Play in December 2026:
+
+<a href="https://play.google.com/store/apps/details?id=com.bryxx.smashparty"><img src="assets/smash-party.svg" width="32%" alt="Royal Smash Party 3D, a cannon physics game for Android"></a>
+<a href="https://play.google.com/store/apps/details?id=com.borofpani.toycartangle"><img src="assets/toy-car-tangle.svg" width="32%" alt="Toy Car Tangle 3D, a traffic puzzle game for Android"></a>
+<a href="https://play.google.com/store/apps/details?id=com.borofpani.zooranger"><img src="assets/zoo-ranger.svg" width="32%" alt="Zoo Ranger, an idle animal park tycoon for Android"></a>
+
+- **[Royal Smash Party 3D](https://thesakibhasan.com/games/royal-smash-party-3d/)**: aim a toy cannon and knock everything off the table. Made in Unity. [Google Play](https://play.google.com/store/apps/details?id=com.bryxx.smashparty)
+- **[Toy Car Tangle 3D](https://thesakibhasan.com/games/toy-car-tangle-3d/)**: tap toy cars out of tangled roads, in the right order. Made in Unity. [Google Play](https://play.google.com/store/apps/details?id=com.borofpani.toycartangle)
+- **[Zoo Ranger](https://thesakibhasan.com/games/zoo-ranger/)**: rescue wild animals and run your own park. An idle tycoon made with three.js. [Google Play](https://play.google.com/store/apps/details?id=com.borofpani.zooranger)
+
+Play these two in the browser, right now:
 
 <a href="https://playgama.com/game/windup-gear-connect-puzzle"><img src="assets/windup.svg" width="49%" alt="Windup, a gear puzzle game"></a>
 <a href="https://playgama.com/game/holdfast-3d"><img src="assets/cottage-guard.svg" width="49%" alt="Cottage Guard, a 3D tower defense game"></a>
 
-- **Windup** is a calm puzzle: connect every gear, then watch the machine run. [Play in the browser](https://playgama.com/game/windup-gear-connect-puzzle) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.borofpani.windup).
-- **Cottage Guard** is a pastel 3D tower defense, called Holdfast 3D on the web. [Play in the browser](https://playgama.com/game/holdfast-3d) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.borofpani.cottageguard).
+- **[Windup](https://thesakibhasan.com/games/windup-gear-connect-puzzle/)** is a calm puzzle: connect every gear, then watch the machine run. [Browser](https://playgama.com/game/windup-gear-connect-puzzle) · [App Store](https://apps.apple.com/app/windup-gear-connect-puzzle/id6838242092) · [Google Play](https://play.google.com/store/apps/details?id=com.borofpani.windup)
+- **[Cottage Guard](https://thesakibhasan.com/games/cottage-guard-tower-defense/)** is a pastel 3D tower defense, called Holdfast 3D on the web. [Browser](https://playgama.com/game/holdfast-3d) · [Google Play](https://play.google.com/store/apps/details?id=com.borofpani.cottageguard)
 
 I built both solo with three.js.
 
@@ -61,17 +73,12 @@ I specialise in hybrid-casual and puzzle games. The tools are Google Ads, Meta, 
 
 ## Writing
 
-On LinkedIn:
-
-- [About 400 new mobile games launched today. How many can you name?](https://lnkd.in/p/gtDFbA3P)
-- [Puzzle's most played games are not its top earners](https://lnkd.in/p/ge9S_giD)
-- [One day of the hybridcasual charts tells you more than a year of hot takes](https://lnkd.in/p/gpp_k2wV)
-
-On my site:
-
+- [About 400 new mobile games launched today. How many can you name?](https://thesakibhasan.com/insights/400-new-mobile-games-a-day/) ([on LinkedIn](https://lnkd.in/p/gtDFbA3P))
+- [Puzzle's most played games are not its top earners](https://thesakibhasan.com/insights/puzzle-downloads-vs-revenue/) ([on LinkedIn](https://lnkd.in/p/ge9S_giD))
+- [One day of the hybridcasual charts tells you more than a year of hot takes](https://thesakibhasan.com/insights/one-day-of-hybridcasual-charts/) ([on LinkedIn](https://lnkd.in/p/gpp_k2wV))
 - [Mobile Gaming Playbook Resets Every 6-7 Years: We're Due](https://thesakibhasan.com/insights/mobile-gaming-playbook-resets/)
-- [The Evolution of Hybrid-casual Mobile Gaming](https://thesakibhasan.com/insights/evolution-of-hybrid-casual/)
 - [Deep-casual vs. Hybrid-casual: Navigating the Nuance](https://thesakibhasan.com/insights/deep-casual-vs-hybrid-casual/)
+- [The Evolution of Hybrid-casual Mobile Gaming](https://thesakibhasan.com/insights/evolution-of-hybrid-casual/)
 
 ## From my university days
 
@@ -79,4 +86,4 @@ My most-starred repo is still a set of [64-bit NASM assembly examples](https://g
 
 ---
 
-I take on growth and monetization consulting, game and website builds, and half-working AI-generated projects that need finishing. [Tell me what you need](https://thesakibhasan.com/#contact).
+I take on growth and monetization consulting, game and website builds, and half-working AI-generated projects that need finishing. See [what each service covers](https://thesakibhasan.com/services/), read [more about me](https://thesakibhasan.com/about/), or [tell me what you need](https://thesakibhasan.com/#contact).
