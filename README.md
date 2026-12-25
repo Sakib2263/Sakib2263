@@ -22,10 +22,6 @@ I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I lead [
 
 I joined Softograph as a Digital Marketing Manager, became Growth Manager, then took over Borofpani. We're turning it into what we believe is Bangladesh's first game studio with a complete ecosystem: design, development, publishing, growth and monetization in one place, with local and global brands as partners.
 
-<a href="https://arcwing.borofpani.com/"><img src="assets/arcwing.jpg" width="100%" alt="Arcwing, a drone flight simulator by Borofpani: FPV, racing, tactical and cinematic"></a>
-
-**[Arcwing](https://arcwing.borofpani.com/)** is our newest launch, a drone simulator built fully in-house in Bangladesh. Racers and hobby pilots practise on it in the browser, and drone makers can test a model in the sim before they build it.
-
 ## Free tools for AI, game art and Windows
 
 <a href="https://github.com/Sakib2263/relvark-app"><img src="assets/relvark.svg" width="24%" alt="Relvark, a desktop app that runs a team of AI coding agents"></a>
@@ -91,6 +87,12 @@ I specialise in hybrid-casual and puzzle games. The tools are Google Ads, Meta, 
 ## From my university days
 
 My most-starred repo is still a set of [64-bit NASM assembly examples](https://github.com/Sakib2263/64-Bit-NASM-Assembly-Code-Examples). There is also [AirStrike Defense](https://github.com/Sakib2263/AirStrike-Defense), a small C++ game, and [AI search algorithms](https://github.com/Sakib2263/AI-Search-Algorithms) compared with graphs in Python.
+
+## Also at Borofpani: Arcwing
+
+<a href="https://arcwing.borofpani.com/"><img src="assets/arcwing.jpg" width="100%" alt="Arcwing, a drone flight simulator by Borofpani: FPV, racing, tactical and cinematic"></a>
+
+**[Arcwing](https://arcwing.borofpani.com/)** is a drone simulator our team at Borofpani built fully in-house in Bangladesh, for racers, hobby pilots and drone makers. My part is growing it at scale and gamifying it for each of those groups.
 
 ---
 
