@@ -18,6 +18,8 @@ I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I lead [
 <a href="https://www.youtube.com/@Classified006"><img src="assets/button-youtube.svg" width="32%" alt="Classified006 on YouTube"></a>
 <a href="mailto:sakibhasan2263@gmail.com"><img src="assets/button-email.svg" width="32%" alt="Email Sakib Hasan"></a>
 
+I'm on Wikipedia too: [my user page](https://en.wikipedia.org/wiki/User:Sakib2263).
+
 ## What I'm building at Borofpani
 
 I joined Softograph as a Digital Marketing Manager, became Growth Manager, then took over Borofpani. We're building a game studio with a complete ecosystem in Bangladesh: design, development, publishing, growth and monetization in one place, with local and global brands as partners. Before that I spent more than four years at Free Pixel Games (also known as ITIW and TapPocket), which [The Business Standard](https://www.tbsnews.net/features/panorama/countrys-first-mobile-game-developer-company-took-root-programming-book-bought) calls Bangladesh's first mobile game developer.
