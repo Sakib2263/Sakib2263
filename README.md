@@ -20,7 +20,7 @@ I'm a mobile game growth and partnerships manager in Dhaka, Bangladesh. I lead [
 
 ## What I'm building at Borofpani
 
-I joined Softograph as a Digital Marketing Manager, became Growth Manager, then took over Borofpani. We're turning it into what we believe is Bangladesh's first game studio with a complete ecosystem: design, development, publishing, growth and monetization in one place, with local and global brands as partners.
+I joined Softograph as a Digital Marketing Manager, became Growth Manager, then took over Borofpani. We're building a game studio with a complete ecosystem in Bangladesh: design, development, publishing, growth and monetization in one place, with local and global brands as partners. Before that I spent more than four years at Free Pixel Games (also known as ITIW and TapPocket), which [The Business Standard](https://www.tbsnews.net/features/panorama/countrys-first-mobile-game-developer-company-took-root-programming-book-bought) calls Bangladesh's first mobile game developer.
 
 ## Free tools for AI, game art and Windows
 
